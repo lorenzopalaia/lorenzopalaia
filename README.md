@@ -4,6 +4,8 @@
 
 <img align="center" alt="Coding" width="1000" src="https://raw.githubusercontent.com/lorenzopalaia/lorenzopalaia/refs/heads/main/repo_assets/banner.gif">
 
+![](https://komarev.com/ghpvc/?username=lorenzopalaia&abbreviated=true)
+
 Hello fellow Earthlings! 🌍 I'm Lorenzo, your friendly neighborhood Software Engineer. When I'm not coding, you can find me exploring the vast realms of programming, diving deep into the mysteries of artificial intelligence, and navigating the blockchain universe. I've got a knack for finance, and I love to embark on adventures around the globe. Let's create some magic with code!
 
 💡 Ideas? Get in touch with me via:
