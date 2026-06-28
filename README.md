@@ -10,11 +10,11 @@ Hello fellow Earthlings! 🌍 I'm Lorenzo, your friendly neighborhood Software E
 
 💡 Ideas? Get in touch with me via:
 <br>
-✉️ Email at lorenzopalaia53@gmail.com
+✉️ Email at info@lorenzopalaia.com
 
 - 🌍  I'm based in Rome, Italy
 - 🖥️  See my portfolio at [lorenzopalaia.com](http://lorenzopalaia.com)
-- ✉️  You can contact me at [lorenzopalaia53@gmail.com](mailto:lorenzopalaia53@gmail.com)
+- ✉️  You can contact me at [info@lorenzopalaia.com](mailto:info@lorenzopalaia.com)
 <!--
 - 🚀  I'm currently working on [\-](http://-)
 - 🧠  I'm learning -
