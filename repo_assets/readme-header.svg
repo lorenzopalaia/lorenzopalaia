@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+<title id="title">Lorenzo Palaia — Software Engineer</title>
+<desc id="desc">Dark technical editorial banner with ivory typography, signal-orange circuitry and a geometric network diagram.</desc>
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#f6f3ea" stroke-opacity=".055" stroke-width="1"/></pattern>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7040" stop-opacity=".20"/><stop offset="1" stop-color="#ff7040" stop-opacity="0"/></linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="17"/></filter>
+</defs>
+<rect width="1200" height="380" fill="#141614"/>
+<rect width="1200" height="380" fill="url(#grid)"/>
+<circle cx="1010" cy="180" r="168" fill="url(#fade)" filter="url(#soft)"/>
+<!-- frame -->
+<path d="M24 28H1176M24 350H1176" stroke="#3a4039" stroke-width="1"/>
+<text x="26" y="18" fill="#ff7040" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="10" letter-spacing="2">ENGINEERING / PROFILE 001</text>
+<text x="1174" y="18" fill="#a4a69e" text-anchor="end" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="10" letter-spacing="1.5">ROME, ITALY · 2026</text>
+<!-- left typography -->
+<text x="28" y="133" fill="#f6f3ea" font-family="'DejaVu Sans', Arial, sans-serif" font-size="94" font-weight="700" letter-spacing="-7">LORENZO</text>
+<text x="28" y="218" fill="none" stroke="#f6f3ea" stroke-width="1.25" font-family="'DejaVu Sans', Arial, sans-serif" font-size="90" font-weight="500" letter-spacing="-6">PALAIA</text>
+<rect x="30" y="246" width="8" height="8" fill="#ff7040"/>
+<text x="52" y="254" fill="#f6f3ea" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="13" letter-spacing="1.1">SOFTWARE ENGINEER</text>
+<text x="30" y="286" fill="#a4a69e" font-family="'DejaVu Sans', Arial, sans-serif" font-size="15">Building software, tools and systems that solve real problems.</text>
+<!-- right diagram area -->
+<g transform="translate(735 56)">
+  <rect x="0" y="0" width="425" height="252" fill="#1a1d1a" fill-opacity=".82" stroke="#3a4039"/>
+  <rect x="0" y="0" width="425" height="252" fill="url(#grid)"/>
+  <g fill="none" stroke="#a4a69e" stroke-opacity=".74" stroke-width="1.35">
+    <path d="M28 178H110V112H190V70H280V132H385"/>
+    <path d="M44 48H126V88H206V204H330V168H397" stroke-opacity=".35"/>
+    <path d="M88 225V190H155V150H246V35H354V75" stroke-opacity=".32"/>
+    <path d="M28 112H68V48H126" stroke-opacity=".28"/>
+  </g>
+  <path d="M28 178C94 178 98 220 166 204S235 123 280 132S349 168 397 168" fill="none" stroke="#ff7040" stroke-width="3"/>
+  <g fill="#141614" stroke="#f6f3ea" stroke-width="1.5">
+    <circle cx="28" cy="178" r="5"/><circle cx="190" cy="70" r="5"/><circle cx="280" cy="132" r="5"/><circle cx="385" cy="132" r="5"/><circle cx="206" cy="204" r="4"/>
+  </g>
+  <g fill="#ff7040"><circle cx="166" cy="204" r="6"/><circle cx="397" cy="168" r="5"/><rect x="121" y="83" width="8" height="8"/><rect x="350" y="71" width="8" height="8"/></g>
+  <g fill="#a4a69e" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="8" letter-spacing="1.2">
+    <text x="16" y="18">SYSTEM / 01</text><text x="407" y="18" text-anchor="end">SIGNAL PATH</text>
+    <text x="16" y="240">IDEA → BUILD → ITERATE</text><text x="407" y="240" text-anchor="end">41.9028° N</text>
+  </g>
+</g>
+<g fill="#a4a69e" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="9" letter-spacing="1.2">
+  <text x="28" y="370">FULL-STACK DEVELOPMENT</text><text x="390" y="370">AUTOMATION</text><text x="590" y="370">DEVELOPER TOOLS</text>
+  <text x="1173" y="370" text-anchor="end">GITHUB / OPEN SOURCE</text>
+</g>
+<rect x="1170" y="343" width="6" height="6" fill="#ff7040"/>
+</svg>
