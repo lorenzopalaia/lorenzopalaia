@@ -1,107 +1,65 @@
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=FE418E&random=false&width=940&lines=Hey%2C+I'm+Lorenzo.+Welcome+to+my+Coding+world!" alt="Hey,I'm Lorenzo and Welcome to my coding world! animated typed out" width="90%" align="middle"/>
+<div align="center">
+  <img src="./repo_assets/readme-header.svg" alt="Lorenzo Palaia — Software Engineer" width="100%" />
+</div>
 
-## Software Engineer | Computer and Automation Engineering Graduate
-
-<img align="center" alt="Coding" width="1000" src="https://raw.githubusercontent.com/lorenzopalaia/lorenzopalaia/refs/heads/main/repo_assets/banner.gif">
-
-![](https://komarev.com/ghpvc/?username=lorenzopalaia&abbreviated=true)
-
-Hello fellow Earthlings! 🌍 I'm Lorenzo, your friendly neighborhood Software Engineer. When I'm not coding, you can find me exploring the vast realms of programming, diving deep into the mysteries of artificial intelligence, and navigating the blockchain universe. I've got a knack for finance, and I love to embark on adventures around the globe. Let's create some magic with code!
-
-💡 Ideas? Get in touch with me via:
-<br>
-✉️ Email at info@lorenzopalaia.com
-
-- 🌍  I'm based in Rome, Italy
-- 🖥️  See my portfolio at [lorenzopalaia.com](http://lorenzopalaia.com)
-- ✉️  You can contact me at [info@lorenzopalaia.com](mailto:info@lorenzopalaia.com)
-<!--
-- 🚀  I'm currently working on [\-](http://-)
-- 🧠  I'm learning -
-- 🤝  I'm open to collaborating on -
-- ⚡  -
--->
-
-<a href="https://www.github.com/lorenzopalaia" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/github/followers/lorenzopalaia?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" />
-</a>
-<!--
-<a href="https://www.x.com/-" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/twitter/follow/-?logo=twitter&style=for-the-badge&color=0891b2&labelColor=1c1917" />
-</a>
-<a href="https://www.twitch.tv/-" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/twitch/status/-?logo=twitchsx&style=for-the-badge&color=0891b2&labelColor=1c1917&label=TWITCH+STATUS" >
-</a>
--->
-
-### Skills
-
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vuejs-colored.svg" width="36" height="36" alt="Vue" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" width="36" height="36" alt="Vite" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://www.heroku.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/heroku-colored.svg" width="36" height="36" alt="Heroku" /></a><a href="https://flask.palletsprojects.com/en/2.0.x/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored.svg" width="36" height="36" alt="Flask" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a><a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored.svg" width="36" height="36" alt="MacOS" /></a><a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg" width="36" height="36" alt="PyTorch" /></a><a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" width="36" height="36" alt="TensorFlow" /></a><a href="https://store.arduino.cc/?gclid=Cj0KCQjw2eilBhCCARIsAG0Pf8uueBifykWcsSS4LPESeGQfxGVKJYnzV7bz471XfknQJy_1VINVWM8aAkLtEALw_wcB" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" width="36" height="36" alt="Arduino" /></a><a href="https://www.raspberrypi.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/raspberrypi-colored.svg" width="36" height="36" alt="Raspberry Pi" /></a>
+<p align="center">
+  <a href="https://github.com/lorenzopalaia"><img src="https://img.shields.io/badge/GITHUB-141614?style=flat-square&logo=github&logoColor=f6f3ea" alt="GitHub" /></a>
+  <a href="https://lorenzopalaia.com"><img src="https://img.shields.io/badge/PORTFOLIO-141614?style=flat-square&logo=googlechrome&logoColor=ff7040" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/lorenzopalaia"><img src="https://img.shields.io/badge/LINKEDIN-141614?style=flat-square&logo=linkedin&logoColor=f6f3ea" alt="LinkedIn" /></a>
+  <a href="mailto:info@lorenzopalaia.com"><img src="https://img.shields.io/badge/CONTACT-141614?style=flat-square&logo=minutemailer&logoColor=ff7040" alt="Email" /></a>
 </p>
 
-### Socials
+<p align="center">
+  <sub><code>SOFTWARE ENGINEER</code> &nbsp;·&nbsp; <code>COMPUTER & AUTOMATION ENGINEERING</code> &nbsp;·&nbsp; <code>ROME, ITALY</code></sub>
+</p>
 
-<p align="left">
-<!--
-<a href="https://www.behance.com/-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/behance.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/behance.svg" width="32" height="32" /> </picture> </a> <a href="https://www.codepen.io/-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/codepen-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/codepen.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/codepen.svg" width="32" height="32" /> </picture> </a> <a href="https://codesandbox.io/u/-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/codesandbox-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/codesandbox.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/codesandbox.svg" width="32" height="32" /> </picture> </a> <a href="https://www.dev.to/-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" width="32" height="32" /> </picture> </a> <a href="https://discord.com/users/-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </picture> </a> <a href="https://www.dribbble.com/-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble.svg" width="32" height="32" /> </picture> </a><a href="https://www.facebook.com/-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /> </picture> </a>
--->
-<a href="https://www.github.com/lorenzopalaia" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a>
-<!--
-<a href="https://-.hashnode.dev" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/hashnode.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/hashnode.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a>
--->
-<a href="https://www.linkedin.com/in/lorenzopalaia" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a>
-<!--
-<a href="https://www.polywork.com/-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/polywork.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/polywork.svg" width="32" height="32" /> </picture> </a> <a href="http://www.medium.com/-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" width="32" height="32" /> </picture> </a> <a href="https://-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/rss.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/rss.svg" width="32" height="32" /> </picture> </a> <a href="https://www.stackoverflow.com/users/-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a> <a href="https://www.youtube.com/@-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" /> </picture> </a> <a href="https://www.threads.net/@-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" width="32" height="32" /> </picture> </a> <a href="https://www.twitch.tv/-" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitch.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitch.svg" width="32" height="32" /> </picture> </a></p>
--->
+---
 
-### Badges
+## `01` / Profile
 
-<b>My GitHub Stats</b>
+I'm Lorenzo, a Software Engineer at Reply and a Computer & Automation Engineering graduate from Sapienza University of Rome. I work across frontend and backend development, turning requirements into maintainable applications and reliable services.
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lorenzopalaia&custom_title=Lorenzo%27s%20GitHub%20Activity%20Graph&bg_color=141321&color=A9FEF7&line=626069&point=F8D847&area_color=FE428E&title_color=FE428E&area=true" alt="My Github Activity Graph" width="100%">
-</div>
+I'm especially interested in product engineering, system integration, automation and developer tools — from the user interface down to the infrastructure that keeps things running.
 
-<br><h2></h2><br>
+## `02` / Selected repositories
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lorenzopalaia&theme=radical&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="Trophy" align="middle" />
-  <br><h2></h2><br>
-  <img src="https://streak-stats.demolab.com?user=baf-03&theme=radical" width="49%" alt="streaks graph" />
-  <img src="https://github-readme-stats.vercel.app/api?username=lorenzopalaia&theme=radical&show_icons=true&count_private=true" width="49%" alt="stats graph" />
-</div>
+<table border="0" cellpadding="6" cellspacing="0" width="100%">
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/lorenzopalaia/HackTrackEU"><img src="./repo_assets/project-hacktrackeu.svg" alt="HackTrackEU — searchable directory of hackathons across Europe" width="100%" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/lorenzopalaia/MediaShift"><img src="./repo_assets/project-mediashift.svg" alt="MediaShift — self-hostable file conversion service" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/lorenzopalaia/StackHound"><img src="./repo_assets/project-stackhound.svg" alt="StackHound — repository technology analysis" width="100%" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/lorenzopalaia/TurboClone"><img src="./repo_assets/project-turboclone.svg" alt="TurboClone — macOS GitHub repository cloning utility" width="100%" /></a></td>
+  </tr>
+</table>
 
-<br><h2></h2><br>
+## `03` / Toolchain
 
-<!--
-<a href="http://www.github.com/lorenzopalaia"><img src="https://github-readme-activity-graph.cyclic.app/graph?username=lorenzopalaia&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph" alt="GitHub Commits Graph" /></a>
--->
+<p align="center">
+  <img src="./repo_assets/stack-map.svg" alt="Technology stack grouped into frontend, backend, data, platform and systems" width="100%" />
+</p>
 
-<!--
-<a href="https://github.com/lorenzopalaia" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lorenzopalaia&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
--->
+## `04` / GitHub activity
 
-<!--
-<b>Top Repositories</b>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lorenzopalaia&bg_color=141614&color=f6f3ea&line=ff7040&point=ff7040&area=true&hide_border=true&custom_title=CONTRIBUTION%20TRACE" alt="GitHub contribution activity graph" width="100%" />
+</p>
 
-<div width="100%" align="center"><a href="https://github.com/lorenzopalaia/Neural-Style-Transfer-and-Genre-Classification" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=lorenzopalaia&repo=Neural-Style-Transfer-and-Genre-Classification&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/lorenzopalaia/Blocktracr" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=lorenzopalaia&repo=Blocktracr&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lorenzopalaia&show_icons=true&hide_border=true&bg_color=141614&title_color=f6f3ea&text_color=a4a69e&icon_color=ff7040&ring_color=ff7040&hide=contribs" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lorenzopalaia&layout=compact&hide_border=true&bg_color=141614&title_color=f6f3ea&text_color=a4a69e&icon_color=ff7040" alt="Most used programming languages" />
+</p>
 
-<br /><br /><br /><br /><br />
+## `05` / Outside the editor
 
-<div width="100%" align="center"><a href="https://github.com/lorenzopalaia/Arduino-Oscilloscope" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=lorenzopalaia&repo=Arduino-Oscilloscope&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div>
--->
+Applied AI, embedded systems, blockchain, finance, automation and developer experience. I like learning new domains by building something tangible.
 
-<!--
-### Support Me
+---
 
-<ul style="list-style-type: none; margin: 0;">
-
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.buymeacoffee.com/-"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a></li>
-
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.ko-fi.com/-"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" width="150"/></a></li>
-
-</ul>
--->
-
-[![](https://visitcount.itsvg.in/api?id=lorenzopalaia&label=Profile%20Views&color=1&icon=3&pretty=true)](https://visitcount.itsvg.in)
+<p align="center">
+  <sub>OPEN TO INTERESTING PROBLEMS, THOUGHTFUL COLLABORATION AND USEFUL SOFTWARE.</sub><br />
+  <a href="https://lorenzopalaia.com"><strong>lorenzopalaia.com</strong></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:info@lorenzopalaia.com">info@lorenzopalaia.com</a>
+</p>

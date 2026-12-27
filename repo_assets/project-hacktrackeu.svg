@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="230" viewBox="0 0 560 230" role="img" aria-labelledby="title desc">
+<title id="title">HackTrackEU</title><desc id="desc">A searchable directory of hackathons across Europe.</desc>
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#f6f3ea" stroke-opacity=".045" fill="none"/></pattern></defs>
+<rect x="1" y="1" width="558" height="228" fill="#1a1d1a" stroke="#3a4039"/>
+<rect x="1" y="1" width="558" height="228" fill="url(#g)"/>
+<path d="M1 1H559" stroke="#ff7040" stroke-width="3"/>
+<text x="24" y="28" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="10" fill="#ff7040" letter-spacing="1.5">01 / PLATFORM</text>
+<text x="536" y="29" text-anchor="end" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="17" fill="#ff7040">↗</text>
+<text x="24" y="93" font-family="'DejaVu Sans', Arial, sans-serif" font-size="35" font-weight="600" letter-spacing="-2.0" fill="#f6f3ea">HackTrackEU</text>
+<text x="25" y="123" font-family="'DejaVu Sans', Arial, sans-serif" font-size="12.5" fill="#a4a69e">A searchable directory of hackathons across Europe.</text>
+<path d="M10 144H80V94H145V120H212V62H286V92H330" transform="translate(365 24) scale(.48 .78)" fill="none" stroke="#f6f3ea" stroke-opacity=".56" stroke-width="1.8"/>
+<path d="M344 57V151" stroke="#3a4039" stroke-width="1"/>
+<path d="M365 157H536" stroke="#3a4039" stroke-width="1"/>
+<g fill="#ff7040"><circle cx="365" cy="157" r="3"/><circle cx="408" cy="157" r="3"/><circle cx="451" cy="157" r="3"/><circle cx="494" cy="157" r="3"/><circle cx="536" cy="157" r="3"/></g>
+<text x="24" y="194" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="9" fill="#71766e" letter-spacing="1">TECHNICAL FIELD</text>
+<text x="24" y="211" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="9" fill="#f6f3ea" letter-spacing=".7">NEXT.JS  /  REACT  /  TYPESCRIPT</text>
+</svg>
