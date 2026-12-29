@@ -25,7 +25,7 @@ I'm especially interested in product engineering, system integration, automation
 
 <table border="0" cellpadding="6" cellspacing="0" width="100%">
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/lorenzopalaia/HackTrackEU"><img src="./repo_assets/project-hacktrackeu.svg" alt="HackTrackEU — searchable directory of hackathons across Europe" width="100%" /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/lorenzopalaia/HackTrack-EU"><img src="./repo_assets/project-hacktrackeu.svg" alt="HackTrackEU — searchable directory of hackathons across Europe" width="100%" /></a></td>
     <td width="50%" valign="top"><a href="https://github.com/lorenzopalaia/MediaShift"><img src="./repo_assets/project-mediashift.svg" alt="MediaShift — self-hostable file conversion service" width="100%" /></a></td>
   </tr>
   <tr>
